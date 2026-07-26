@@ -3,7 +3,7 @@
 coupon = .05
 faceValue = 1000
 term = 3
-marketRate = .05 #given for valuation
-bondPrice = 1000 #given for YTM
+marketRate = .1 #given for valuation
+bondPrice = 875.657 #given for YTM
 
 
